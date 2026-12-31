@@ -1,33 +1,41 @@
-# Mohamed Magdy
-### Senior Data Analyst · Business Intelligence
+# Mohamed Magdy · Senior Data Analyst
 
-I help teams decide where to focus when a headline KPI hides a problem. I work with SQL Server, PostgreSQL and Power BI, from defining the grain of a dataset to testing a decision with DAX.
+**Power BI · SQL Server · PostgreSQL · DAX**  /  [All projects](https://github.com/mohamedmagdyda-bot?tab=repositories)
 
-## Featured analysis
+I build dashboards that help operations and risk teams decide where to intervene and how to measure the result.
 
-**[Consumer complaints and operational risk](https://github.com/mohamedmagdyda-bot/consumer-complaints)**
+## [Consumer Complaints & Operational Risk](https://github.com/mohamedmagdyda-bot/consumer-complaints)
 
-A **97.49%** on-time response rate still left **32,193** late replies. Debt collection represented 19.10% of complaints but 47.35% of delays.
+Debt collection accounted for **19.10% of complaints** and **47.35% of late responses**.
 
-I tested whether cutting debt collection delays in half would be enough to reach a 99% target. At the same complaint volume, that would prevent **7,622** delays and leave **11,748** more to address elsewhere. The scenario gives operations teams a reason to look beyond a single workflow.
+[![Complaint trends, late responses and a 99% response target](https://raw.githubusercontent.com/mohamedmagdyda-bot/consumer-complaints/main/previews/overview.png)](https://github.com/mohamedmagdyda-bot/consumer-complaints)
 
-[SQL validation](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/sql/02_validate.sql) · [DAX measures](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/dax/01_measures.dax) · [Case study](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/docs/CASE_STUDY.md)
+**Would halving debt collection delays reach the 99% target?** At the same volume, that change would prevent 7,622 delays and leave 11,748 more to address across other workflows.
 
-## More business questions
+[Case study](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/docs/CASE_STUDY.md) · [SQL validation](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/sql/02_validate.sql) · [DAX measures](https://github.com/mohamedmagdyda-bot/consumer-complaints/blob/main/dax/01_measures.dax)
 
-| Project | Question and approach |
+## [Digital Payments & Fraud Detection](https://github.com/mohamedmagdyda-bot/digital-payments-fraud)
+
+The existing flag caught **16 of 8,213 fraud cases** in 6.36 million simulated PaySim transactions.
+
+[![PaySim transaction volumes, hourly activity and value by payment type](https://raw.githubusercontent.com/mohamedmagdyda-bot/digital-payments-fraud/main/previews/overview.png)](https://github.com/mohamedmagdyda-bot/digital-payments-fraud)
+
+A broader rule lifted recall to **66.61%** in simulation but generated **1.19 million false positives**. I compared detection gains with the number of alerts an investigation team would have to review.
+
+## Selected dashboards
+
+| [Retail Performance](https://github.com/mohamedmagdyda-bot/retail-commercial-performance) | [Credit Risk](https://github.com/mohamedmagdyda-bot/credit-risk) |
 | :--- | :--- |
-| [Payment fraud](https://github.com/mohamedmagdyda-bot/digital-payments-fraud) | **Can a perfectly accurate alert still fail?** Every flagged payment was fraudulent, but the control caught only **16 of 8,213** known fraud cases. I compared detection coverage with the workload for reviewers. |
-| [Retail performance](https://github.com/mohamedmagdyda-bot/retail-commercial-performance) | **Did higher sales mean more units sold?** Revenue rose **38.13%** over comparable periods. I separated the contribution of unit volume from changes in revenue per unit. |
-| [Credit risk](https://github.com/mohamedmagdyda-bot/credit-risk) | **Which loans belong in the denominator?** I separated **1.35M resolved loans** from the wider portfolio of 2.26M accepted loans before testing lending rules against observed outcomes. |
-| [E-commerce conversion](https://github.com/mohamedmagdyda-bot/ecommerce-conversion) | **Where do shoppers leave the funnel?** I turned five months of cosmetics shopping events into a star schema to compare conversion across funnel stages and customer segments. |
-| [Flight delays](https://github.com/mohamedmagdyda-bot/aviation-flight-delays) | **Which delays are worth targeting?** I compared airports against benchmarks and modelled how changes in airline, aircraft and air system delays could affect on-time performance. |
+| [![Comparable stores and commercial performance](https://raw.githubusercontent.com/mohamedmagdyda-bot/retail-commercial-performance/main/previews/overview.jpg)](https://github.com/mohamedmagdyda-bot/retail-commercial-performance) | [![Loan portfolio and charge-offs by grade](https://raw.githubusercontent.com/mohamedmagdyda-bot/credit-risk/main/previews/overview.png)](https://github.com/mohamedmagdyda-bot/credit-risk) |
+| Revenue grew **38.13%** while units fell **7.25%**. I separated same-store growth from changes in sales per unit. | **19.98%** of resolved loans charged off. I tested lending rules on loans with known outcomes. |
 
+| [E-commerce Conversion](https://github.com/mohamedmagdyda-bot/ecommerce-conversion) | [Flight Delays](https://github.com/mohamedmagdyda-bot/aviation-flight-delays) |
+| :--- | :--- |
+| [![Shopping sessions and conversion funnel](https://raw.githubusercontent.com/mohamedmagdyda-bot/ecommerce-conversion/main/previews/overview.png)](https://github.com/mohamedmagdyda-bot/ecommerce-conversion) | [![Airport delays and on-time performance](https://raw.githubusercontent.com/mohamedmagdyda-bot/aviation-flight-delays/main/previews/overview.png)](https://github.com/mohamedmagdyda-bot/aviation-flight-delays) |
+| **3.43%** of eligible sessions converted. I traced the largest drop before checkout to the step between product view and cart. | **47 of 322 airports** accounted for 80% of delay minutes. I identified where turnaround improvements could have the greatest reach. |
 
-## How I work
+## How I validate the analysis
 
-- **Define the metric.** Agree on the population, denominator and comparison period before building the dashboard.
-- **Check the numbers.** Reconcile SQL totals with DAX measures and test how filters affect the results.
-- **Make the trade-off visible.** Separate historical results from scenarios and explain what the data cannot establish.
+I define the population and comparison period, reconcile SQL totals with DAX measures, and check how filters change each denominator. I label simulations separately so readers can distinguish observed results from potential outcomes.
 
-[Browse all projects](https://github.com/mohamedmagdyda-bot?tab=repositories)
+[Explore all 19 analytics projects →](https://github.com/mohamedmagdyda-bot?tab=repositories)
