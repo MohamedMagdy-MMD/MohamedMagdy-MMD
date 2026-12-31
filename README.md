@@ -1,5 +1,3 @@
-<img align="right" width="98" src="https://raw.githubusercontent.com/mohamedmagdyda-bot/mohamedmagdyda-bot/main/Mohamed-Magdy.webp" alt="Mohamed Magdy">
-
 # Mohamed Magdy · Senior Data Analyst
 
 **[Download CV (PDF)](https://raw.githubusercontent.com/mohamedmagdyda-bot/mohamedmagdyda-bot/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [19 projects by business question](https://github.com/mohamedmagdyda-bot/mohamedmagdyda-bot/blob/main/PORTFOLIO.md)
