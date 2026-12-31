@@ -1,6 +1,8 @@
+<img align="right" width="98" src="https://raw.githubusercontent.com/mohamedmagdyda-bot/mohamedmagdyda-bot/main/Mohamed-Magdy.webp" alt="Mohamed Magdy">
+
 # Mohamed Magdy · Senior Data Analyst
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [19 projects by business question](https://github.com/mohamedmagdyda-bot/mohamedmagdyda-bot/blob/main/PORTFOLIO.md)
+**[Download CV (PDF)](https://raw.githubusercontent.com/mohamedmagdyda-bot/mohamedmagdyda-bot/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [19 projects by business question](https://github.com/mohamedmagdyda-bot/mohamedmagdyda-bot/blob/main/PORTFOLIO.md)
 
 I work with sales, finance and operations teams to define KPIs, build reporting models and reconcile the numbers executives use to make decisions.
 
