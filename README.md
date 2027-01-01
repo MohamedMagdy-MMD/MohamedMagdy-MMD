@@ -1,6 +1,6 @@
 # Mohamed Magdy · Senior Data Analyst & Data Engineer
 
-**[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [23 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
+**[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [24 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
 I build data pipelines and Power BI reports that connect operational events to business decisions. In [E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform), I reconciled orders and payments across two databases. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product.
 
