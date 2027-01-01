@@ -7,6 +7,9 @@ Each of the 19 analytics projects opens with a Power BI dashboard, findings and 
 
 ## Data engineering
 
+- **[E-Commerce CDC Platform](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform)** · SQL Server CDC · Debezium · Kafka · PostgreSQL · dbt · Airflow
+  I reconciled 5 million synthetic rows across 360 matching hash groups and verified recovery before and after the database commit. [Architecture and results](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform#system-architecture)
+
 - **[Real-Time Seat Booking](https://github.com/MohamedMagdy-MMD/real-time-seat-booking)** · Kafka · Python · PostgreSQL
   I forced a crash between the database and Kafka commits. Replaying **250 records** caused no extra booking changes. In a separate **5 million** message test, all three partitions finished with zero lag.
 

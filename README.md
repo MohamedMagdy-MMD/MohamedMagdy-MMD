@@ -2,14 +2,28 @@
 
 **[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [23 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
-I use SQL and Power BI to help teams decide where to act. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product. In [Real-Time Seat Booking](https://github.com/MohamedMagdy-MMD/real-time-seat-booking), I tested whether a pipeline could recover from a crash without booking a seat twice.
+I build data pipelines and Power BI reports that connect operational events to business decisions. In [E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform), I reconciled orders and payments across two databases. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product.
 
 **At Mina Excellence**, I build sales, profitability and collections reports. I translate business requirements into data definitions and workflows across 20+ ERP and CRM modules covering eight business entities.
 
 **Analytics** · Power BI, DAX, Power Query, SQL Server, Excel<br>
-**Engineering** · Python, PostgreSQL, PostGIS, Kafka, Airflow, Docker
+**Engineering** · Python, SQL Server CDC, Debezium, Kafka, PostgreSQL, PostGIS, dbt, Airflow, Docker
 
-[Operational risk](#risk) · [Streaming and pipelines](#data-engineering) · [Fraud detection](#fraud) · [More dashboards](#more-case-studies)
+[E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) · [Operational risk](#risk) · [Streaming and pipelines](#data-engineering) · [Fraud detection](#fraud) · [More dashboards](#more-case-studies)
+
+## [E-Commerce CDC Platform](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform)
+
+**SQL Server CDC · Debezium · Kafka · Python · PostgreSQL · dbt · Airflow**
+
+**Can finance trust the balance after a consumer crashes?** I tested failures before and after the PostgreSQL commit. Both inserts recovered with **zero missing events or duplicate writes**. Across **5 million synthetic records**, all **360 source-to-warehouse hash groups** matched.
+
+| System architecture | Real-time CDC |
+| :---: | :---: |
+| [![E-commerce CDC architecture from SQL Server to PostgreSQL](https://raw.githubusercontent.com/MohamedMagdy-MMD/ecommerce-cdc-platform/main/images/system-architecture.png)](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) | [![An order change moves through Kafka to a durable checkpoint](https://raw.githubusercontent.com/MohamedMagdy-MMD/ecommerce-cdc-platform/main/images/real-time-cdc.gif)](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) |
+| **Crash recovery and replay** | **Financial reconciliation** |
+| [![Rollback and replay versus offset repair](https://raw.githubusercontent.com/MohamedMagdy-MMD/ecommerce-cdc-platform/main/images/crash-recovery-replay.gif)](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) | [![Order value, payments, outstanding balance and validation results](https://raw.githubusercontent.com/MohamedMagdy-MMD/ecommerce-cdc-platform/main/images/final-results-validation.png)](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) |
+
+[Pipeline code](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform/blob/main/consumer/streaming.py) · [Recovery tests](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform/blob/main/docs/recovery/README.md) · [Validation report](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform/blob/main/benchmarks/README.md) · [GitHub Actions](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform/actions/workflows/ci.yml)
 
 <a name="risk"></a>
 
@@ -91,4 +105,4 @@ I use SQL and Power BI to help teams decide where to act. In [Consumer Complaint
 | Only **3.43%** of eligible sessions converted. I followed shoppers from product view through checkout to find where they dropped out. | **47 of 322 airports** accounted for 80% of delay minutes. I compared airports to prioritize turnaround reviews. |
 | [Star schema](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/05_star_schema.sql) · [Funnel SQL](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/06_funnel_analysis.sql) | [Flight performance measures](https://github.com/MohamedMagdy-MMD/aviation-flight-delays/blob/main/measures.dax) |
 
-[Browse all 23 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
+[Browse all 24 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
