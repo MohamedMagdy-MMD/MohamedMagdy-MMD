@@ -1,4 +1,4 @@
-# Analytics portfolio · Mohamed Magdy
+# Analytics and data engineering portfolio · Mohamed Magdy
 
 [Profile](https://github.com/MohamedMagdy-MMD) · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email](mailto:mohamedmagdyda@gmail.com)
 
@@ -7,13 +7,17 @@ Each of the 19 analytics projects opens with a Power BI dashboard, findings and 
 
 ## Data engineering
 
-**[Earthquake Data Platform](https://github.com/MohamedMagdy-MMD/earthquake-data-platform) · Python, PostgreSQL, PostGIS**  
-I tracked USGS revisions without double-counting earthquakes. Of 1,829,002 current events, four had conflicting timestamps. The pipeline kept them for review and excluded them from trusted reports.
+- **[Real-Time Seat Booking](https://github.com/MohamedMagdy-MMD/real-time-seat-booking)** · Kafka · Python · PostgreSQL
+  I forced a crash between the database and Kafka commits. Replaying **250 records** caused no extra booking changes. In a separate **5 million** message test, all three partitions finished with zero lag.
 
-[Architecture](https://github.com/MohamedMagdy-MMD/earthquake-data-platform#system-architecture) · [Automated tests](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/actions/workflows/ci.yml) · [Recovery guide](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/blob/main/docs/operations.md)
+- **[Earthquake Data Platform](https://github.com/MohamedMagdy-MMD/earthquake-data-platform)** · Python · PostgreSQL · PostGIS
+  I kept revisions separate from the current catalog. Of **1,829,002 events**, four had conflicting timestamps. I kept those records for review and excluded them from trusted reports.
 
-- [Industrial IoT Telemetry](https://github.com/MohamedMagdy-MMD/industrial-iot-telemetry) · Compare indexing and monthly partitioning on ten million simulated readings.
-- [Exchange Rates Pipeline](https://github.com/MohamedMagdy-MMD/exchange-rates-pipeline) · Replay daily imports in Airflow without duplicating rates in PostgreSQL.
+- **[Industrial IoT Telemetry](https://github.com/MohamedMagdy-MMD/industrial-iot-telemetry)** · PostgreSQL · SQL · Docker
+  I compared seven queries across four layouts on **10 million simulated readings**. An index cut a June sensor lookup from 742.731 ms to 1.287 ms. Monthly partitions helped most on a different query, cutting full sensor history time by **78.1%** versus the indexed table.
+
+- **[Exchange Rates Pipeline](https://github.com/MohamedMagdy-MMD/exchange-rates-pipeline)** · Airflow · Python · PostgreSQL
+  I tested a rolling seven-day window. Three runs processed **63 observations** and left **21 unique rates**. A separate SQL check confirmed that a correction updates the existing rate.
 
 ## Risk and financial decisions
 
