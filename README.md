@@ -1,7 +1,7 @@
 # Mohamed Magdy · Senior Data Analyst
 
 **[Download CV (PDF)]([Mohamed-Magdy-CV.pdf](https://github.com/user-attachments/files/37064098/Mohamed-Magdy-CV.pdf)
-)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [19 projects by business question](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
+)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [22 analytics and engineering projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
 I work with sales, finance and operations teams to define KPIs, build reporting models and reconcile the numbers executives use to make decisions.
 
@@ -29,6 +29,16 @@ I work with sales, finance and operations teams to define KPIs, build reporting 
 
 [SQL reconciliation](https://github.com/MohamedMagdy-MMD/digital-payments-fraud/blob/main/validation/reconcile.sql) · [DAX threshold scenarios](https://github.com/MohamedMagdy-MMD/digital-payments-fraud/blob/main/validation/scenarios.dax)
 
+## Data engineering
+
+**[Earthquake Data Platform](https://github.com/MohamedMagdy-MMD/earthquake-data-platform) · Python, PostgreSQL, PostGIS**  
+I tracked USGS revisions without double-counting earthquakes. Of 1,829,002 current events, four had conflicting timestamps. The pipeline kept them for review and excluded them from trusted reports.
+
+[Architecture](https://github.com/MohamedMagdy-MMD/earthquake-data-platform#system-architecture) · [Automated tests](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/actions/workflows/ci.yml) · [Recovery guide](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/blob/main/docs/operations.md)
+
+- [Industrial IoT Telemetry](https://github.com/MohamedMagdy-MMD/industrial-iot-telemetry) · Compare indexing and monthly partitioning on ten million simulated readings.
+- [Exchange Rates Pipeline](https://github.com/MohamedMagdy-MMD/exchange-rates-pipeline) · Replay daily imports in Airflow without duplicating rates in PostgreSQL.
+
 ## More case studies
 
 | [Credit Risk](https://github.com/MohamedMagdy-MMD/credit-risk) | [Retail Performance](https://github.com/MohamedMagdy-MMD/retail-commercial-performance) |
@@ -43,4 +53,4 @@ I work with sales, finance and operations teams to define KPIs, build reporting 
 | Only **3.43%** of eligible sessions converted. I followed shoppers from product view through checkout to find where they dropped out. | **47 of 322 airports** accounted for 80% of delay minutes. I compared airports to prioritize turnaround reviews. |
 | [Star schema](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/05_star_schema.sql) · [Funnel SQL](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/06_funnel_analysis.sql) | [Flight performance measures](https://github.com/MohamedMagdy-MMD/aviation-flight-delays/blob/main/measures.dax) |
 
-[Browse all 19 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
+[Browse all 22 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
