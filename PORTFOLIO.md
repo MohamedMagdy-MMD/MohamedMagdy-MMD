@@ -2,8 +2,18 @@
 
 [Profile](https://github.com/MohamedMagdy-MMD) · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email](mailto:mohamedmagdyda@gmail.com)
 
-Each project opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
+Each of the 19 analytics projects opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
 
+
+## Data engineering
+
+**[Earthquake Data Platform](https://github.com/MohamedMagdy-MMD/earthquake-data-platform) · Python, PostgreSQL, PostGIS**  
+I tracked USGS revisions without double-counting earthquakes. Of 1,829,002 current events, four had conflicting timestamps. The pipeline kept them for review and excluded them from trusted reports.
+
+[Architecture](https://github.com/MohamedMagdy-MMD/earthquake-data-platform#system-architecture) · [Automated tests](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/actions/workflows/ci.yml) · [Recovery guide](https://github.com/MohamedMagdy-MMD/earthquake-data-platform/blob/main/docs/operations.md)
+
+- [Industrial IoT Telemetry](https://github.com/MohamedMagdy-MMD/industrial-iot-telemetry) · Compare indexing and monthly partitioning on ten million simulated readings.
+- [Exchange Rates Pipeline](https://github.com/MohamedMagdy-MMD/exchange-rates-pipeline) · Replay daily imports in Airflow without duplicating rates in PostgreSQL.
 
 ## Risk and financial decisions
 
