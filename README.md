@@ -1,7 +1,6 @@
 # Mohamed Magdy · Senior Data Analyst
 
-**[Download CV (PDF)]([Mohamed-Magdy-CV.pdf](https://github.com/user-attachments/files/37064098/Mohamed-Magdy-CV.pdf)
-)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [22 analytics and engineering projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
+**[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [22 analytics and engineering projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
 I work with sales, finance and operations teams to define KPIs, build reporting models and reconcile the numbers executives use to make decisions.
 
