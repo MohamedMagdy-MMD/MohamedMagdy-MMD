@@ -2,11 +2,11 @@
 
 **[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [23 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
-I build Power BI dashboards for sales, finance and operations teams. My engineering projects focus on what happens before reporting starts, from handling duplicate events to reconciling the numbers after a failed import.
+I use SQL and Power BI to help teams decide where to act. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product. In [Real-Time Seat Booking](https://github.com/MohamedMagdy-MMD/real-time-seat-booking), I tested whether a pipeline could recover from a crash without booking a seat twice.
 
-**At Mina Excellence**, I build reporting for sales, profitability and collections. I translate business requirements into data definitions and workflows across 20+ ERP and CRM modules covering eight business entities.
+**At Mina Excellence**, I build sales, profitability and collections reports. I translate business requirements into data definitions and workflows across 20+ ERP and CRM modules covering eight business entities.
 
-**Analytics** · Power BI, DAX, Power Query, SQL Server, Excel
+**Analytics** · Power BI, DAX, Power Query, SQL Server, Excel<br>
 **Engineering** · Python, PostgreSQL, PostGIS, Kafka, Airflow, Docker
 
 [Operational risk](#risk) · [Streaming and pipelines](#data-engineering) · [Fraud detection](#fraud) · [More dashboards](#more-case-studies)
