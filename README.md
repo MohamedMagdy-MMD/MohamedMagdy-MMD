@@ -1,13 +1,13 @@
 # Mohamed Magdy · Senior Data Analyst & Data Engineer
 
-**[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [24 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
+**[Download CV (PDF)](https://raw.githubusercontent.com/MohamedMagdy-MMD/MohamedMagdy-MMD/main/Mohamed-Magdy-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [mohamedmagdyda@gmail.com](mailto:mohamedmagdyda@gmail.com) · [29 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md)
 
-I build data pipelines and Power BI reports that connect operational events to business decisions. In [E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform), I reconciled orders and payments across two databases. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product.
+I build streaming pipelines and warehouses, then use Power BI to explain where money, time or service quality is at risk. In [E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform), I reconciled orders and payments across two databases. In [Consumer Complaints](https://github.com/MohamedMagdy-MMD/consumer-complaints), I traced 47.35% of late responses to one product.
 
 **At Mina Excellence**, I build sales, profitability and collections reports. I translate business requirements into data definitions and workflows across 20+ ERP and CRM modules covering eight business entities.
 
-**Analytics** · Power BI, DAX, Power Query, SQL Server, Excel<br>
-**Engineering** · Python, SQL Server CDC, Debezium, Kafka, PostgreSQL, PostGIS, dbt, Airflow, Docker
+**19 analytics projects** · Power BI, DAX, Power Query, SQL Server, Excel<br>
+**10 engineering projects** · Python, SQL Server CDC, Debezium, Kafka, Flink, PostgreSQL, Iceberg, dbt, Airflow
 
 [E-Commerce CDC](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform) · [Operational risk](#risk) · [Streaming and pipelines](#data-engineering) · [Fraud detection](#fraud) · [More dashboards](#more-case-studies)
 
@@ -38,6 +38,33 @@ I build data pipelines and Power BI reports that connect operational events to b
 [Case study](https://github.com/MohamedMagdy-MMD/consumer-complaints/blob/main/docs/CASE_STUDY.md) · [SQL checks](https://github.com/MohamedMagdy-MMD/consumer-complaints/blob/main/sql/02_validate.sql) · [DAX measures](https://github.com/MohamedMagdy-MMD/consumer-complaints/blob/main/dax/01_measures.dax)
 
 ## Data engineering
+
+| Streaming recovery | Financial history |
+|---|---|
+| **[Telecom Network Intelligence](https://github.com/MohamedMagdy-MMD/telecom-network-intelligence-platform)**<br>Kafka · Flink · ClickHouse<br><br>[![Telecom Network Intelligence workflow](https://raw.githubusercontent.com/MohamedMagdy-MMD/telecom-network-intelligence-platform/main/docs/architecture/resilient.gif)](https://github.com/MohamedMagdy-MMD/telecom-network-intelligence-platform)<br><br>I interrupted a stream of 10 million synthetic network observations twice to test whether operators could distinguish a reporting outage from a network incident. | **[Financial Transactions Lakehouse](https://github.com/MohamedMagdy-MMD/financial-transactions-lakehouse)**<br>Iceberg · Trino<br><br>[![Financial Transactions Lakehouse workflow](https://raw.githubusercontent.com/MohamedMagdy-MMD/financial-transactions-lakehouse/main/docs/showcase/time-travel.gif)](https://github.com/MohamedMagdy-MMD/financial-transactions-lakehouse)<br><br>I preserved duplicate deliveries and late corrections, then checked the final transaction amounts independently in Trino. |
+
+<details>
+<summary>Explore three smaller pipelines for late sales, API revisions and order quality</summary>
+
+**[Incremental Sales Warehouse](https://github.com/MohamedMagdy-MMD/incremental-sales-warehouse)**<br>PostgreSQL · dbt
+
+[![Incremental Sales Warehouse workflow](https://raw.githubusercontent.com/MohamedMagdy-MMD/incremental-sales-warehouse/main/docs/graphics/pipeline.gif)](https://github.com/MohamedMagdy-MMD/incremental-sales-warehouse)
+
+All 100 late sales matched the customer and product versions valid on the sale date. Replaying the batch changed none of the 200,000 sales lines.
+
+**[World Bank Indicators](https://github.com/MohamedMagdy-MMD/world-bank-incremental-etl)**<br>Python · REST · PostgreSQL
+
+[![World Bank Indicators workflow](https://raw.githubusercontent.com/MohamedMagdy-MMD/world-bank-incremental-etl/main/docs/graphics/pipeline.gif)](https://github.com/MohamedMagdy-MMD/world-bank-incremental-etl)
+
+I loaded 70,224 observations and replayed 2,128 without changing a single trusted value.
+
+**[Order Quality Controls](https://github.com/MohamedMagdy-MMD/order-data-quality-framework)**<br>DuckDB · Great Expectations · Parquet
+
+[![Order Quality Controls workflow](https://raw.githubusercontent.com/MohamedMagdy-MMD/order-data-quality-framework/main/docs/graphics/pipeline.gif)](https://github.com/MohamedMagdy-MMD/order-data-quality-framework)
+
+I reconciled 100,000 synthetic orders to 99,300 accepted and 700 quarantined, counting each rejected order once even when it failed multiple rules.
+
+</details>
 
 ### [Real-Time Seat Booking](https://github.com/MohamedMagdy-MMD/real-time-seat-booking)
 
@@ -105,4 +132,4 @@ I build data pipelines and Power BI reports that connect operational events to b
 | Only **3.43%** of eligible sessions converted. I followed shoppers from product view through checkout to find where they dropped out. | **47 of 322 airports** accounted for 80% of delay minutes. I compared airports to prioritize turnaround reviews. |
 | [Star schema](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/05_star_schema.sql) · [Funnel SQL](https://github.com/MohamedMagdy-MMD/ecommerce-conversion/blob/main/sql/06_funnel_analysis.sql) | [Flight performance measures](https://github.com/MohamedMagdy-MMD/aviation-flight-delays/blob/main/measures.dax) |
 
-[Browse all 24 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
+[Browse all 29 projects](https://github.com/MohamedMagdy-MMD/MohamedMagdy-MMD/blob/main/PORTFOLIO.md) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email me](mailto:mohamedmagdyda@gmail.com)
