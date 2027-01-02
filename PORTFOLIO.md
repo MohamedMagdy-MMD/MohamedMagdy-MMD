@@ -2,10 +2,25 @@
 
 [Profile](https://github.com/MohamedMagdy-MMD) · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email](mailto:mohamedmagdyda@gmail.com)
 
-Each of the 19 analytics projects opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
+The 10 engineering projects cover ingestion, streaming, recovery and dimensional modeling. Each of the 19 analytics projects opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
 
 
 ## Data engineering
+
+- **[Telecom Network Intelligence](https://github.com/MohamedMagdy-MMD/telecom-network-intelligence-platform)** · Kafka · Flink · ClickHouse
+  I interrupted a stream of 10 million synthetic network observations twice to test whether operators could distinguish a reporting outage from a network incident.
+
+- **[Financial Transactions Lakehouse](https://github.com/MohamedMagdy-MMD/financial-transactions-lakehouse)** · Iceberg · Trino
+  I preserved duplicate deliveries and late corrections, then checked the final transaction amounts independently in Trino.
+
+- **[Incremental Sales Warehouse](https://github.com/MohamedMagdy-MMD/incremental-sales-warehouse)** · PostgreSQL · dbt
+  All 100 late sales matched the customer and product versions valid on the sale date. Replaying the batch changed none of the 200,000 sales lines.
+
+- **[World Bank Indicators](https://github.com/MohamedMagdy-MMD/world-bank-incremental-etl)** · Python · REST · PostgreSQL
+  I loaded 70,224 observations and replayed 2,128 without changing a single trusted value.
+
+- **[Order Quality Controls](https://github.com/MohamedMagdy-MMD/order-data-quality-framework)** · DuckDB · Great Expectations · Parquet
+  I reconciled 100,000 synthetic orders to 99,300 accepted and 700 quarantined, counting each rejected order once even when it failed multiple rules.
 
 - **[E-Commerce CDC Platform](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform)** · SQL Server CDC · Debezium · Kafka · PostgreSQL · dbt · Airflow
   I reconciled 5 million synthetic rows across 360 matching hash groups and verified recovery before and after the database commit. [Architecture and results](https://github.com/MohamedMagdy-MMD/ecommerce-cdc-platform#system-architecture)
