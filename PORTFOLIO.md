@@ -2,7 +2,7 @@
 
 [Profile](https://github.com/MohamedMagdy-MMD) · [LinkedIn](https://www.linkedin.com/in/mohamed-magdy-980154181) · [Email](mailto:mohamedmagdyda@gmail.com)
 
-The 10 engineering projects cover ingestion, streaming, recovery and dimensional modeling. Each of the 19 analytics projects opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
+The engineering projects cover ingestion, streaming, recovery and dimensional modeling. Each of the analytics projects opens with a Power BI dashboard, findings and a recommended decision. The case studies use historical or simulated data. Scenario estimates describe possible outcomes.
 
 
 ## Data engineering
